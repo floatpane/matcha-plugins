@@ -1,0 +1,21 @@
+{
+  "name": "otp_code",
+  "title": "OTP Code",
+  "description": "Finds one-time verification codes and shows them in a card at the top of the email, plus a notification when a code arrives in the subject line.",
+  "version": "1.0.0",
+  "author": {
+    "github_username": "floatpane",
+    "display_name": "floatpane"
+  },
+  "repository_url": "https://github.com/floatpane/official-matcha-plugins",
+  "source_branch": "master",
+  "source_sha": "3fbe90bc9461328602dce3ef6df700cd5b7466b6",
+  "file_sha": "3ed9a0f7645b41481b21b533b3c2077f4d323770",
+  "sha256": "92848580b45da1cf0293ff14b685cc0480a81ef64370e11ab4ba7acfd390b24a",
+  "submitted_at": "2026-12-06T09:06:14.298Z",
+  "tags": [
+    "productivity",
+    "security",
+    "reading"
+  ]
+}

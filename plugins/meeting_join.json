@@ -1,0 +1,20 @@
+{
+  "name": "meeting_join",
+  "title": "Meeting Join",
+  "description": "Pins a Join card with the call link, meeting ID, and passcode at the top of invites for Zoom, Google Meet, Teams, Webex, Whereby, and Jitsi.",
+  "version": "1.0.0",
+  "author": {
+    "github_username": "floatpane",
+    "display_name": "floatpane"
+  },
+  "repository_url": "https://github.com/floatpane/official-matcha-plugins",
+  "source_branch": "master",
+  "source_sha": "3fbe90bc9461328602dce3ef6df700cd5b7466b6",
+  "file_sha": "fc2a729655d61e1a4ca646c3e040dfe49af85605",
+  "sha256": "7f6ed0e050ed609c63dd72c9b690eb6324afe6ae499c311c2695756403d91004",
+  "submitted_at": "2026-12-06T09:06:14.298Z",
+  "tags": [
+    "productivity",
+    "reading"
+  ]
+}

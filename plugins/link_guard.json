@@ -1,0 +1,20 @@
+{
+  "name": "link_guard",
+  "title": "Link Guard",
+  "description": "Adds a link report under every email and warns about phishing tricks: links that show one site but open another, raw IP addresses, look-alike domains, shorteners, and unencrypted links.",
+  "version": "1.0.0",
+  "author": {
+    "github_username": "floatpane",
+    "display_name": "floatpane"
+  },
+  "repository_url": "https://github.com/floatpane/official-matcha-plugins",
+  "source_branch": "master",
+  "source_sha": "3fbe90bc9461328602dce3ef6df700cd5b7466b6",
+  "file_sha": "9bf97ecad7e4099568ca610a8804766d06432769",
+  "sha256": "ea0b94c0c98027b4ed4896d1e9b1df9f771499d4dd1bd40265529d1a2f90ba2b",
+  "submitted_at": "2026-12-06T09:06:14.298Z",
+  "tags": [
+    "security",
+    "reading"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "quote_fold",
+  "title": "Quote Fold",
+  "description": "Folds the quoted reply history at the bottom of emails into a single line so long threads only show what's new.",
+  "version": "1.0.0",
+  "author": {
+    "github_username": "floatpane",
+    "display_name": "floatpane"
+  },
+  "repository_url": "https://github.com/floatpane/official-matcha-plugins",
+  "source_branch": "master",
+  "source_sha": "3fbe90bc9461328602dce3ef6df700cd5b7466b6",
+  "file_sha": "853834b6bc56fe6caae9877204dff5c312693646",
+  "sha256": "950bd03e2288dd67eaa66ca7fbc3d1c2b7c48dcfa40acff0b40c8e86f1c62cd9",
+  "submitted_at": "2026-12-06T09:06:14.298Z",
+  "tags": [
+    "reading",
+    "UI"
+  ]
+}

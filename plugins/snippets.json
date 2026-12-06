@@ -1,0 +1,21 @@
+{
+  "name": "snippets",
+  "title": "Snippets",
+  "description": "Reusable text snippets in the composer. Press ctrl+t, type a name, and the snippet is added, with {first}, {date}, and {time} filled in. Save your own with +name text.",
+  "version": "1.0.0",
+  "author": {
+    "github_username": "floatpane",
+    "display_name": "floatpane"
+  },
+  "repository_url": "https://github.com/floatpane/official-matcha-plugins",
+  "source_branch": "master",
+  "source_sha": "3fbe90bc9461328602dce3ef6df700cd5b7466b6",
+  "file_sha": "3dc28a527e2af9c6d99f869b4f200fe5a5216dae",
+  "sha256": "9a8489e373caafb4d2ec4da8afbda4a62388467af9599df4942be49b1f5c67b4",
+  "submitted_at": "2026-12-06T09:06:14.298Z",
+  "tags": [
+    "compose",
+    "productivity",
+    "keyboard"
+  ]
+}

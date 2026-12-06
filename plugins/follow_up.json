@@ -1,0 +1,21 @@
+{
+  "name": "follow_up",
+  "title": "Follow Up",
+  "description": "Press F on any email to set a follow-up reminder. A corner badge counts what's due, matcha lists overdue items at startup, and replying to the thread clears it automatically.",
+  "version": "1.0.0",
+  "author": {
+    "github_username": "floatpane",
+    "display_name": "floatpane"
+  },
+  "repository_url": "https://github.com/floatpane/official-matcha-plugins",
+  "source_branch": "master",
+  "source_sha": "3fbe90bc9461328602dce3ef6df700cd5b7466b6",
+  "file_sha": "00b7f003907f73cc376cfb858c345d71e7bcf145",
+  "sha256": "6058f803b61d1ad67532fbb61f004c687f0e48a349a6a75ed5507cadf158da4d",
+  "submitted_at": "2026-12-06T09:06:14.298Z",
+  "tags": [
+    "productivity",
+    "keyboard",
+    "notifications"
+  ]
+}
